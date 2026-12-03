@@ -1,0 +1,19 @@
+[package]
+name = "xoextractor-lite"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Turns Crossout's item pictures, portraits, banners, emblems, patches and icons into PNG files"
+repository = "https://github.com/vamp-xo/XoExtractor-Lite"
+
+[dependencies]
+bytemuck = { version = "1.25.2", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
+memmap2 = "0.9.12"
+png = "0.18.1"
+pollster = "1.0.3"
+resvg = { version = "0.50.0", default-features = false }
+roxmltree = "0.21.2"
+texture2ddecoder = "0.1.2"
+wgpu = "30.0.2"
+zstd = "0.14.5"
